@@ -1,0 +1,3 @@
+﻿  SimplefreeGLUTcode_Polygon_Editor_26.cpp
+D:\학교 자료들\3학년 1학기\기초컴퓨터그래픽스\Assignments\HW1\VSProject\1.5.SimplefreeGLUTcode_Polygon_Editor_26\1.5.SimplefreeGLUTcode_Polygon_Editor\SimplefreeGLUTcode_Polygon_Editor_26.cpp(21,8): warning C4101: 'scale_factor' :참조되지 않은 지역 변수입니다.
+  1.5.SimplefreeGLUTcode_Polygon_Editor.vcxproj -> D:\학교 자료들\3학년 1학기\기초컴퓨터그래픽스\Assignments\HW1\VSProject\1.5.SimplefreeGLUTcode_Polygon_Editor_26\x64\Debug\1.5.SimplefreeGLUTcode_Polygon_Editor.exe
