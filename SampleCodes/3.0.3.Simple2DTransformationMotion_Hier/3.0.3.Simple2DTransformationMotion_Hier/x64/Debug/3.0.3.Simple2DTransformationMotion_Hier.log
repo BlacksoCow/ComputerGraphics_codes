@@ -1,0 +1,5 @@
+﻿  3.0.3.Simple2DTransformationMotion_Hier.cpp
+D:\학교 자료들\3학년 1학기\기초컴퓨터그래픽스\SampleCodes\3.0.3.Simple2DTransformationMotion_Hier\3.0.3.Simple2DTransformationMotion_Hier\objects.h(427,76): warning C4305: '초기화 중': 'double'에서 'GLfloat'(으)로 잘립니다.
+D:\학교 자료들\3학년 1학기\기초컴퓨터그래픽스\SampleCodes\3.0.3.Simple2DTransformationMotion_Hier\3.0.3.Simple2DTransformationMotion_Hier\objects.h(428,85): warning C4305: '초기화 중': 'double'에서 'GLfloat'(으)로 잘립니다.
+D:\학교 자료들\3학년 1학기\기초컴퓨터그래픽스\SampleCodes\3.0.3.Simple2DTransformationMotion_Hier\3.0.3.Simple2DTransformationMotion_Hier\objects.h(430,97): warning C4305: '초기화 중': 'double'에서 'GLfloat'(으)로 잘립니다.
+  3.0.3.Simple2DTransformationMotion_Hier.vcxproj -> D:\학교 자료들\3학년 1학기\기초컴퓨터그래픽스\SampleCodes\3.0.3.Simple2DTransformationMotion_Hier\x64\Debug\3.0.3.Simple2DTransformationMotion_Hier.exe
