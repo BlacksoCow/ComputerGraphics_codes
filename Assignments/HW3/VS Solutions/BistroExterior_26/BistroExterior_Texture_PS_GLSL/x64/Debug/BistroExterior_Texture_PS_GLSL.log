@@ -1,0 +1,19 @@
+﻿  DrawScene.cpp
+C:\usr\CSE4170\include\FreeImage\FreeImage.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+D:\학교 자료들\3학년 1학기\기초컴퓨터그래픽스\Assignments\HW3\VS Solutions\BistroExterior_26\BistroExterior_Texture_PS_GLSL\DrawScene.cpp(110,64): warning C4305: '=': 'double'에서 'float'(으)로 잘립니다.
+D:\학교 자료들\3학년 1학기\기초컴퓨터그래픽스\Assignments\HW3\VS Solutions\BistroExterior_26\BistroExterior_Texture_PS_GLSL\DrawScene.cpp(360,34): warning C4244: '=': 'int'에서 'GLfloat'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\학교 자료들\3학년 1학기\기초컴퓨터그래픽스\Assignments\HW3\VS Solutions\BistroExterior_26\BistroExterior_Texture_PS_GLSL\DrawScene.cpp(365,34): warning C4244: '=': 'int'에서 'GLfloat'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\학교 자료들\3학년 1학기\기초컴퓨터그래픽스\Assignments\HW3\VS Solutions\BistroExterior_26\BistroExterior_Texture_PS_GLSL\DrawScene.cpp(374,34): warning C4244: '=': 'int'에서 'GLfloat'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\학교 자료들\3학년 1학기\기초컴퓨터그래픽스\Assignments\HW3\VS Solutions\BistroExterior_26\BistroExterior_Texture_PS_GLSL\DrawScene.cpp(379,34): warning C4244: '=': 'int'에서 'GLfloat'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\학교 자료들\3학년 1학기\기초컴퓨터그래픽스\Assignments\HW3\VS Solutions\BistroExterior_26\BistroExterior_Texture_PS_GLSL\DrawScene.cpp(433,35): warning C4244: '인수': 'int'에서 'GLfloat'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\학교 자료들\3학년 1학기\기초컴퓨터그래픽스\Assignments\HW3\VS Solutions\BistroExterior_26\BistroExterior_Texture_PS_GLSL\DrawScene.cpp(454,25): warning C4101: 'tx_pixmap_32' :참조되지 않은 지역 변수입니다.
+D:\학교 자료들\3학년 1학기\기초컴퓨터그래픽스\Assignments\HW3\VS Solutions\BistroExterior_26\BistroExterior_Texture_PS_GLSL\DrawScene.cpp(497,7): warning C4101: 'filename' :참조되지 않은 지역 변수입니다.
+  DynamicObjects.cpp
+  LoadScene.cpp
+C:\usr\CSE4170\include\FreeImage\FreeImage.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  Objects.cpp
+  StaticObjects.cpp
+  main.cpp
+C:\usr\CSE4170\include\FreeImage\FreeImage.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  코드를 생성하고 있습니다...
+  BistroExterior_Texture_PS_GLSL.vcxproj -> D:\학교 자료들\3학년 1학기\기초컴퓨터그래픽스\Assignments\HW3\VS Solutions\BistroExterior_26\x64\Debug\BistroExterior_Texture_PS_GLSL.exe
