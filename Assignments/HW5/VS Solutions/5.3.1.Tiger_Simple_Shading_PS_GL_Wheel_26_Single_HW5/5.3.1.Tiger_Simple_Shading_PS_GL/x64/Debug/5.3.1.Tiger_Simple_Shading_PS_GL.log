@@ -1,0 +1,5 @@
+﻿  5.3.1.Tiger_Simple_Shading_PS_GLSL_Wheel_26_Single.cpp
+C:\usr\CSE4170\include\FreeImage\FreeImage.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+D:\학교 자료들\3학년 1학기\기초컴퓨터그래픽스\Assignments\HW5\VS Solutions\5.3.1.Tiger_Simple_Shading_PS_GL_Wheel_26_Single_HW5\5.3.1.Tiger_Simple_Shading_PS_GL\5.3.1.Tiger_Simple_Shading_PS_GLSL_Wheel_26_Single.cpp(889,31): warning C4244: '인수': 'float'에서 'GLint'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\학교 자료들\3학년 1학기\기초컴퓨터그래픽스\Assignments\HW5\VS Solutions\5.3.1.Tiger_Simple_Shading_PS_GL_Wheel_26_Single_HW5\5.3.1.Tiger_Simple_Shading_PS_GL\5.3.1.Tiger_Simple_Shading_PS_GLSL_Wheel_26_Single.cpp(891,36): warning C4244: '인수': 'float'에서 'GLint'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  5.3.1.Tiger_Simple_Shading_PS_GL.vcxproj -> D:\학교 자료들\3학년 1학기\기초컴퓨터그래픽스\Assignments\HW5\VS Solutions\5.3.1.Tiger_Simple_Shading_PS_GL_Wheel_26_Single_HW5\x64\Debug\5.3.1.Tiger_Simple_Shading_PS_GL.exe
